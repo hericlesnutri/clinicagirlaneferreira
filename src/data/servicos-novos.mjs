@@ -159,6 +159,7 @@ export const servicosNovos = [
   {
     slug: 'perfiloplastia',
     ativo: true, categoria: 'facial', pilar: 'reestruturacao', profissional: 'girlane',
+    casosDe: ['harmonizacao-do-queixo-1'],   // mesmo caso usado na capa
     nome: 'Perfiloplastia',
     curto: 'Nariz, lábios e queixo em equilíbrio no perfil.',
     h1: 'Perfiloplastia em Joinville',

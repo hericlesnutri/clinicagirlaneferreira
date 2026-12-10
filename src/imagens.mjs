@@ -29,8 +29,6 @@ export const fotoEquipe = (chave) => foto(`img/equipe/${chave}.webp`);
 // Serviços que ainda não têm foto própria usam uma foto do espaço da clínica como capa.
 // Quando chegar a foto do serviço (img/tratamentos/<slug>.webp), ela passa na frente.
 const capaReserva = {
-  'perfiloplastia': 'img/tratamentos/harmonizacao-facial.webp',
-  'olheiras': 'img/clinica/consultorio-dra-girlane.webp',
   'ultrassom-microfocado': 'img/clinica/consultorio-dra-girlane.webp',
   'botox-para-suor-excessivo': 'img/clinica/atendimento-recepcao.webp',
   'empina-bumbum': 'img/clinica/sala-tratamentos-corporais.webp',
@@ -44,6 +42,9 @@ const capaReserva = {
 export const capaServico = (slug) => foto(`img/tratamentos/${slug}.webp`) || (capaReserva[slug] ? foto(capaReserva[slug]) : null);
 // Capa com antes (esquerda) e depois (direita) de um resultado, usada nos cartões da página Serviços
 export const capaResultado = (slug) => foto(`img/tratamentos/resultado/${slug}.webp`);
+// Capas em que o antes fica em cima e o depois embaixo (fotos largas, como sobrancelhas e lábios)
+const capasEmPe = [];
+export const classeCapa = (slug) => 'cartao-midia capa-resultado' + (capasEmPe.includes(slug) ? ' capa-empilhada' : '');
 export const fotoClinica = (nome) => foto(`img/clinica/${nome}.webp`);
 export const fotosClinica = () => Object.keys(manifest).filter((k) => k.startsWith('img/clinica/')).map((k) => ({ nome: k.split('/').pop().replace('.webp', ''), ...foto(k) }));
 

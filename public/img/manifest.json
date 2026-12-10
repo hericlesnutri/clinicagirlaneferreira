@@ -679,6 +679,14 @@
   1600,
   1200
  ],
+ "img/tratamentos/micropigmentacao-de-sobrancelhas.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/micropigmentacao-labial.webp": [
+  1200,
+  800
+ ],
  "img/tratamentos/nutricao-comportamental.webp": [
   1600,
   1000
@@ -690,6 +698,10 @@
  "img/tratamentos/nutricao-estetica.webp": [
   1600,
   1200
+ ],
+ "img/tratamentos/olheiras.webp": [
+  1200,
+  800
  ],
  "img/tratamentos/preenchimento-com-acido-hialuronico.webp": [
   1600,
@@ -747,14 +759,6 @@
   1200,
   800
  ],
- "img/tratamentos/resultado/micropigmentacao-de-sobrancelhas.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/micropigmentacao-labial.webp": [
-  1200,
-  800
- ],
  "img/tratamentos/resultado/nutricao-comportamental.webp": [
   1200,
   800
@@ -764,6 +768,10 @@
   800
  ],
  "img/tratamentos/resultado/nutricao-estetica.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/perfiloplastia.webp": [
   1200,
   800
  ],

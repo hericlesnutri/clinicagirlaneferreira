@@ -984,3 +984,7 @@ a.tag-servico:hover { text-decoration: none; border-color: rgb(0 0 0 / 0.12); co
 /* Página Serviços: lista "Também fazemos" (serviços que não aparecem como cartão) */
 .lista-tambem { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .lista-tambem .tag-servico { font-size: 15px; padding: 10px 16px; }
+
+/* Capa com antes em cima e depois embaixo: selos no canto esquerdo de cada metade */
+.capa-empilhada span:first-of-type { left: 8px; top: 8px; bottom: auto; }
+.capa-empilhada span:last-of-type { left: 8px; right: auto; top: calc(50% + 8px); bottom: auto; }

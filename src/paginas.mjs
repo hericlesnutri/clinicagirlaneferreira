@@ -5,7 +5,7 @@ import { paginasNutricao, jornadaBase, destaques as destaquesNutri, homeNutricao
 import { perguntasDe } from './perguntas.mjs';
 import { esc, href, absoluta, whatsappUrl, enderecoLinha, mostrar, preenchido, pendente, mapsUrl, telLink, registroTexto, nomeCompleto, dataBR, setCaminho } from './lib.mjs';
 import { pagina, icone, imagem, placeholder, trilha, faqHtml, ctaFinal, caixaAutor, blocoAntesDepois, antesDepois } from './layout.mjs';
-import { foto, fotoEquipe, capaServico, capaResultado, fotoClinica, fotosClinica, todosCasos, casosPara, galeriaPara, faltando } from './imagens.mjs';
+import { foto, fotoEquipe, capaServico, capaResultado, classeCapa, fotoClinica, fotosClinica, todosCasos, casosPara, galeriaPara, faltando } from './imagens.mjs';
 const P_faltando = (x) => faltando.add(x);
 
 const fotoPro = (chave) => fotoEquipe(chave) || (profissionais[chave].foto ? { src: profissionais[chave].foto, largura: 960, altura: 1200 } : null);
@@ -208,7 +208,7 @@ export function nutricao() {
   const perguntas = perguntasDe('nutricao', 'Nutrição (página inicial de nutrição)', h.faqs);
   const cartao = (s) => `<a class="cartao cartao-servico" href="${href('/tratamentos/' + s.slug)}">
     ${capaResultado(s.slug)
-      ? `<div class="cartao-midia capa-resultado">${imagem({ foto: capaResultado(s.slug), alt: `Antes e depois de ${s.nome.toLowerCase()}` })}<span aria-hidden="true">Antes</span><span aria-hidden="true">Depois</span></div>`
+      ? `<div class="${classeCapa(s.slug)}">${imagem({ foto: capaResultado(s.slug), alt: `Antes e depois de ${s.nome.toLowerCase()}` })}<span aria-hidden="true">Antes</span><span aria-hidden="true">Depois</span></div>`
       : `<div class="cartao-midia">${imagem({ foto: capaServico(s.slug), alt: s.nome })}</div>`}
     <div class="cartao-corpo"><h3>${esc(s.nome)}</h3><p>${esc(s.curto || '')}</p><span class="link-seta">Saiba mais ${icone('direita')}</span></div>
   </a>`;
@@ -556,7 +556,7 @@ export function tratamentos() {
   setCaminho(caminho);
   const cartaoCompacto = (s) => `<a class="cartao cartao-servico" href="${href('/tratamentos/' + s.slug)}">
     ${capaResultado(s.slug)
-      ? `<div class="cartao-midia capa-resultado">${imagem({ foto: capaResultado(s.slug), alt: `Antes e depois de ${s.nome.toLowerCase()} na Clínica Girlane Ferreira em Joinville` })}<span aria-hidden="true">Antes</span><span aria-hidden="true">Depois</span></div>`
+      ? `<div class="${classeCapa(s.slug)}">${imagem({ foto: capaResultado(s.slug), alt: `Antes e depois de ${s.nome.toLowerCase()} na Clínica Girlane Ferreira em Joinville` })}<span aria-hidden="true">Antes</span><span aria-hidden="true">Depois</span></div>`
       : `<div class="cartao-midia">${imagem({ foto: capaServico(s.slug), alt: `${s.nome} na Clínica Girlane Ferreira em Joinville` })}</div>`}
     <div class="cartao-corpo">
       <h3>${esc(s.nome)}</h3>
