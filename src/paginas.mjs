@@ -1,5 +1,5 @@
 import { site, profissionais, depoimentos, revisadoEm } from './data/site.mjs';
-import { servicos, servicosAtivos, categorias, pilares, queixas, destaquesHome } from './data/servicos.mjs';
+import { servicos, servicosAtivos, categorias, pilares, queixas, destaquesHome, soNaListaDeServicos } from './data/servicos.mjs';
 import { artigos } from './data/artigos.mjs';
 import { paginasNutricao, jornadaBase, destaques as destaquesNutri, homeNutricao } from './data/nutricao-paginas.mjs';
 import { perguntasDe } from './perguntas.mjs';
@@ -573,7 +573,7 @@ export function tratamentos() {
   // um bloco por área; quando a área tem mais de um profissional (ex.: Corpo),
   // os cartões são separados por quem atende. Serviço feito pelos dois aparece nos dois.
   const blocos = Object.entries(categorias).map(([k, c], i) => {
-    const lista = servicosAtivos.filter((s) => s.categoria === k);
+    const lista = servicosAtivos.filter((s) => s.categoria === k && !soNaListaDeServicos.includes(s.slug));
     if (!lista.length) return '';
     const chaves = [...new Set(lista.flatMap((s) => [s.profissional, ...(s.tambem || [])]))];
     const doProfissional = (ch) => lista.filter((s) => s.profissional === ch || (s.tambem || []).includes(ch));
@@ -596,6 +596,13 @@ export function tratamentos() {
   <p class="lead">Rosto, corpo e nutrição. Cada serviço entra no plano quando faz sentido para você, depois da consulta.</p>
 </div></section>
 ${blocos}
+${(() => {
+  const extras = servicosAtivos.filter((s) => soNaListaDeServicos.includes(s.slug));
+  return extras.length ? `<section class="secao" aria-labelledby="titulo-tambem"><div class="container">
+  <div class="cabecalho-secao"><h2 id="titulo-tambem">Também fazemos</h2><p class="lead">Outros procedimentos que entram no seu plano quando fazem sentido para você.</p></div>
+  <ul class="lista-tambem">${extras.map((s) => `<li><a class="tag-servico" href="${href('/tratamentos/' + s.slug)}">${esc(s.nome)}</a></li>`).join('')}</ul>
+</div></section>` : '';
+})()}
 ${blocoAntesDepois({ servicos: facial, titulo: 'Alguns resultados', pagina: 'tratamentos' })}
 ${ctaFinal('Não sabe por onde começar?', 'Na consulta definimos juntos o que tratar primeiro. É para isso que ela existe.')}`;
   const lista = {
@@ -788,6 +795,7 @@ ${ctaFinal()}`;
     '@type': s.categoria === 'nutricao' ? 'MedicalTherapy' : 'MedicalProcedure',
     '@id': urlAbs + '#procedimento',
     name: s.nome,
+    ...(s.outrosNomes ? { alternateName: s.outrosNomes } : {}),
     description: s.resumo,
     url: urlAbs,
     ...(s.categoria === 'nutricao' ? {} : { procedureType: `https://schema.org/${s.procedimentoTipo}`, howPerformed: s.etapas.map((e) => `${e.titulo}: ${e.texto}`).join(' '), followup: s.cuidados.join('; ') || undefined }),

@@ -26,7 +26,22 @@ export function foto(caminho) {
 }
 
 export const fotoEquipe = (chave) => foto(`img/equipe/${chave}.webp`);
-export const capaServico = (slug) => foto(`img/tratamentos/${slug}.webp`);
+// Serviços que ainda não têm foto própria usam uma foto do espaço da clínica como capa.
+// Quando chegar a foto do serviço (img/tratamentos/<slug>.webp), ela passa na frente.
+const capaReserva = {
+  'perfiloplastia': 'img/tratamentos/harmonizacao-facial.webp',
+  'olheiras': 'img/clinica/consultorio-dra-girlane.webp',
+  'ultrassom-microfocado': 'img/clinica/consultorio-dra-girlane.webp',
+  'botox-para-suor-excessivo': 'img/clinica/atendimento-recepcao.webp',
+  'empina-bumbum': 'img/clinica/sala-tratamentos-corporais.webp',
+  'gordura-localizada': 'img/tratamentos/drenagem-linfatica.webp',
+  'estrias': 'img/clinica/detalhes.webp',
+  'celulite': 'img/clinica/sala-tratamentos-corporais.webp',
+  'criolipolise': 'img/clinica/recepcao.webp',
+  'massagem-relaxante': 'img/tratamentos/massagem-modeladora.webp',
+  'massagem-terapeutica': 'img/clinica/sala-de-espera.webp',
+};
+export const capaServico = (slug) => foto(`img/tratamentos/${slug}.webp`) || (capaReserva[slug] ? foto(capaReserva[slug]) : null);
 // Capa com antes (esquerda) e depois (direita) de um resultado, usada nos cartões da página Serviços
 export const capaResultado = (slug) => foto(`img/tratamentos/resultado/${slug}.webp`);
 export const fotoClinica = (nome) => foto(`img/clinica/${nome}.webp`);

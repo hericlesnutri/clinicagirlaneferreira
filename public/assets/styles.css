@@ -980,3 +980,7 @@ a.tag-servico:hover { text-decoration: none; border-color: rgb(0 0 0 / 0.12); co
 .galeria-resultados { grid-auto-columns: max-content; align-items: start; }
 .galeria-item { margin: 0; height: clamp(280px, 52vw, 420px); border-radius: var(--r-cartao); overflow: hidden; background: var(--areia); border: 1px solid var(--borda-suave); }
 .galeria-item img { height: 100%; width: auto; max-width: min(82vw, 640px); object-fit: cover; display: block; }
+
+/* Página Serviços: lista "Também fazemos" (serviços que não aparecem como cartão) */
+.lista-tambem { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.lista-tambem .tag-servico { font-size: 15px; padding: 10px 16px; }

@@ -276,17 +276,20 @@ P: O que é PEIM?
 R: É a sigla de procedimento estético injetável para microvasos, a técnica que usamos para secar os vasinhos das pernas com microagulhas.
 
 ==================================================
-PÁGINA: Botox para suor excessivo
+PÁGINA: Botox para suor excessivo (botox axilar)
 CÓDIGO: tratamentos/botox-para-suor-excessivo
 --------------------------------------------------
-P: Botox para suor dói?
-R: São várias picadas pequenas, com agulha bem fina. Nas mãos e nos pés, que são mais sensíveis, usamos recursos para deixar a aplicação mais confortável.
+P: Botox axilar e botox para suor são a mesma coisa?
+R: Sim. São dois nomes para o mesmo tratamento: a aplicação de toxina botulínica nas axilas para reduzir o suor excessivo (hiperidrose).
+
+P: Botox axilar dói?
+R: São várias picadas pequenas, com agulha bem fina. A maioria das pacientes acha bem tranquilo.
 
 P: Quanto tempo dura o efeito?
-R: Em média de 6 meses a 1 ano. Varia de pessoa para pessoa e conforme a região tratada.
+R: Em média de 6 meses a 1 ano. Varia de pessoa para pessoa.
 
 P: Parar de suar na axila faz mal?
-R: Não. A área tratada é pequena perto de todas as glândulas de suor do corpo, que continuam controlando a temperatura normalmente.
+R: Não. A axila é uma área pequena perto de todas as glândulas de suor do corpo, que continuam controlando a temperatura normalmente.
 
 ==================================================
 PÁGINA: Clareamento de axilas

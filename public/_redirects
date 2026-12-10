@@ -5,6 +5,8 @@
 /blog/* /conteudo/:splat 301
 /faq /perguntas-frequentes 301
 /botox /tratamentos/toxina-botulinica 301
+/tratamentos/botox-axilar /tratamentos/botox-para-suor-excessivo 301
+/botox-axilar /tratamentos/botox-para-suor-excessivo 301
 /hericles https://nutrihericles.com.br 302
 /nutricionista https://nutrihericles.com.br 302
 /tratamentos/preenchimento-com-acido-hialuronico /tratamentos/preenchimento-labial 301

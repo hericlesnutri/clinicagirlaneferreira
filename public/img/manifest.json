@@ -696,12 +696,32 @@
   1200
  ],
  "img/tratamentos/preenchimento-labial.webp": [
-  1600,
-  1200
+  1200,
+  800
  ],
  "img/tratamentos/reestruturacao-facial.webp": [
   1600,
   1200
+ ],
+ "img/tratamentos/resultado/bigode-chines.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/bioestimuladores-de-colageno.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/clareamento-de-axilas.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/clareamento-de-costas.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/despigmentacao-de-sobrancelhas.webp": [
+  1200,
+  800
  ],
  "img/tratamentos/resultado/emagrecimento.webp": [
   1200,
@@ -716,6 +736,18 @@
   800
  ],
  "img/tratamentos/resultado/hipertrofia.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/laser-co2.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/lipo-enzimatica-de-papada.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/micropigmentacao-de-sobrancelhas.webp": [
   1200,
   800
  ],
@@ -735,15 +767,11 @@
   1200,
   800
  ],
- "img/tratamentos/resultado/olheiras.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/preenchimento-labial.webp": [
-  1200,
-  800
- ],
  "img/tratamentos/resultado/reestruturacao-facial.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/remocao-de-sinais.webp": [
   1200,
   800
  ],

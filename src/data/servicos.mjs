@@ -26,7 +26,7 @@ export const queixas = [
   { titulo: 'Inchaço e pernas pesadas', texto: 'Retenção de líquido que piora no fim do dia ou antes da menstruação.', servico: 'drenagem-linfatica' },
   { titulo: 'Celulite e contorno do corpo', texto: 'Furinhos e sensação de corpo pesado, mesmo cuidando da alimentação.', servico: 'celulite' },
   { titulo: 'Papada', texto: 'Gordura embaixo do queixo que não sai com dieta e apaga a linha da mandíbula.', servico: 'lipo-enzimatica-de-papada' },
-  { titulo: 'Suor excessivo', texto: 'Axilas, mãos ou pés que suam muito além do normal, mesmo com antitranspirante.', servico: 'botox-para-suor-excessivo' },
+  { titulo: 'Suor nas axilas', texto: 'Axilas que suam muito além do normal e marcam a roupa, mesmo com antitranspirante.', servico: 'botox-para-suor-excessivo' },
   { titulo: 'Axilas escuras', texto: 'Escurecimento causado por atrito, lâmina e irritação, que faz você evitar regata.', servico: 'clareamento-de-axilas' },
   { titulo: 'Manchas nas costas', texto: 'Marcas de espinha e tom irregular que fazem você desistir do decote nas costas.', servico: 'clareamento-de-costas' },
   { titulo: 'Emagrecer sem ficar flácida', texto: 'Perder medidas mantendo músculo, firmeza e uma pele bonita.', servico: 'nutricao-estetica' },
@@ -555,3 +555,17 @@ const posicao = (slug) => { const i = ordemServicos.indexOf(slug); return i < 0 
 export const servicos = [...servicosBase, reestruturacao, ...servicosNovos].sort((a, b) => posicao(a.slug) - posicao(b.slug));
 
 export const servicosAtivos = servicos.filter((s) => s.ativo);
+
+// Serviços que continuam no ar (com página própria), mas não aparecem como cartão
+// na página Serviços: ficam só na lista "Também fazemos", no fim da página.
+// Para voltar um serviço para os cartões, apague o nome dele daqui.
+export const soNaListaDeServicos = [
+  'skinbooster',
+  'tratamento-de-manchas',
+  'remocao-de-sinais',
+  'microagulhamento',
+  'bioestimuladores-de-colageno',
+  'despigmentacao-de-sobrancelhas',
+  'botox-para-suor-excessivo',
+  'ultrassom-microfocado',
+];
