@@ -42,7 +42,7 @@ def salvar(im, rel):
 
 rel_key = lambda rel: 'img/' + str(rel).replace('\\', '/')
 
-for pasta in ['equipe', 'clinica', 'tratamentos']:
+for pasta in ['equipe', 'clinica', 'tratamentos', 'galeria']:
     for arq in sorted((origem / pasta).glob('*')) if (origem / pasta).exists() else []:
         if arq.suffix.lower() in EXT:
             salvar(abrir(arq), pathlib.Path(pasta) / (slugify(arq.stem) + '.webp'))

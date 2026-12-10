@@ -113,6 +113,19 @@ R: O desenho e o tom são escolhidos para o seu rosto e aprovados por você ante
 P: Precisa de retoque?
 R: Sim. Realizamos o retoque entre 20 e 30 dias, feito depois da cicatrização, acerta a cor e o desenho.
 
+P: Qual a diferença entre fio a fio e shadow?
+R: No fio a fio, os traços imitam os pelos e o resultado é mais leve. No shadow, o efeito é de sobrancelha esfumada, como se estivesse com maquiagem. Na consulta vemos qual combina com você, e dá para misturar as duas.
+
+==================================================
+PÁGINA: Despigmentação de sobrancelhas
+CÓDIGO: tratamentos/despigmentacao-de-sobrancelhas
+--------------------------------------------------
+P: Dá para tirar todo o pigmento?
+R: Na maioria dos casos dá para clarear bastante ou remover. Pigmentos antigos ou profundos podem pedir mais sessões. Conversamos sobre isso na consulta.
+
+P: Posso fazer uma nova micropigmentação depois?
+R: Sim. Depois que a pele se recupera, planejamos um novo desenho com você.
+
 ==================================================
 PÁGINA: Olheiras
 CÓDIGO: tratamentos/olheiras
@@ -177,6 +190,19 @@ P: Dá para fazer junto com outros procedimentos?
 R: Sim. Muitas vezes o queixo faz parte de um plano com nariz, lábios ou mandíbula.
 
 ==================================================
+PÁGINA: Lipo enzimática de papada
+CÓDIGO: tratamentos/lipo-enzimatica-de-papada
+--------------------------------------------------
+P: A lipo enzimática de papada tem corte?
+R: Não. São aplicações com agulhas finas, feitas aqui no consultório. Você volta para a rotina no mesmo dia.
+
+P: Fica inchado?
+R: Sim. A região costuma inchar por alguns dias depois de cada sessão. Faz parte da resposta do corpo e passa sozinho.
+
+P: Serve para papada de flacidez?
+R: A lipo enzimática trata a gordura. Quando a pele também está flácida, combinamos com estímulo de colágeno. Na consulta vemos o que está formando a sua papada.
+
+==================================================
 PÁGINA: Skinbooster
 CÓDIGO: tratamentos/skinbooster
 --------------------------------------------------
@@ -197,7 +223,7 @@ P: Por que o melasma volta?
 R: Porque os gatilhos continuam: sol, luz visível, calor e hormônios. Por isso a fase de manutenção é parte do tratamento.
 
 ==================================================
-PÁGINA: Remoção de sinais
+PÁGINA: Remoção de verrugas e sinais
 CÓDIGO: tratamentos/remocao-de-sinais
 --------------------------------------------------
 P: Qualquer sinal pode ser removido?
@@ -205,6 +231,9 @@ R: A indicação é feita na consulta, de forma individual, depois de analisar c
 
 P: Fica cicatriz?
 R: Pode ficar uma marca discreta, que depende do tamanho da lesão e da sua pele. Conversamos sobre isso na consulta.
+
+P: Preciso de consulta antes?
+R: Sim. A consulta prévia é obrigatória: analisamos cada lesão antes de qualquer remoção.
 
 ==================================================
 PÁGINA: Xantelasma
@@ -242,6 +271,42 @@ R: Os vasinhos tratados não voltam, mas novos podem surgir com o tempo, por iss
 
 P: Trata varizes?
 R: O tratamento é indicado para vasinhos finos. Na consulta, analisamos o seu caso e indicamos o melhor caminho.
+
+P: O que é PEIM?
+R: É a sigla de procedimento estético injetável para microvasos, a técnica que usamos para secar os vasinhos das pernas com microagulhas.
+
+==================================================
+PÁGINA: Botox para suor excessivo
+CÓDIGO: tratamentos/botox-para-suor-excessivo
+--------------------------------------------------
+P: Botox para suor dói?
+R: São várias picadas pequenas, com agulha bem fina. Nas mãos e nos pés, que são mais sensíveis, usamos recursos para deixar a aplicação mais confortável.
+
+P: Quanto tempo dura o efeito?
+R: Em média de 6 meses a 1 ano. Varia de pessoa para pessoa e conforme a região tratada.
+
+P: Parar de suar na axila faz mal?
+R: Não. A área tratada é pequena perto de todas as glândulas de suor do corpo, que continuam controlando a temperatura normalmente.
+
+==================================================
+PÁGINA: Clareamento de axilas
+CÓDIGO: tratamentos/clareamento-de-axilas
+--------------------------------------------------
+P: Em quantas sessões a axila clareia?
+R: Depende do tom da sua pele e de quanto a região escureceu. Na consulta montamos o protocolo, e você acompanha a evolução sessão a sessão.
+
+P: A mancha pode voltar?
+R: Pode, se o que causou o escurecimento continuar. Por isso ajustamos também a depilação e os produtos que você usa.
+
+==================================================
+PÁGINA: Clareamento das costas
+CÓDIGO: tratamentos/clareamento-de-costas
+--------------------------------------------------
+P: Serve para quem ainda tem espinhas nas costas?
+R: Sim. O protocolo também cuida da oleosidade. Se a acne estiver muito inflamada, tratamos isso primeiro.
+
+P: Quantas sessões preciso?
+R: Depende da quantidade e da profundidade das manchas. Na consulta você já sai com o protocolo definido.
 
 ==================================================
 PÁGINA: Empina bumbum

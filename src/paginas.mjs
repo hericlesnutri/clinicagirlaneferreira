@@ -5,7 +5,7 @@ import { paginasNutricao, jornadaBase, destaques as destaquesNutri, homeNutricao
 import { perguntasDe } from './perguntas.mjs';
 import { esc, href, absoluta, whatsappUrl, enderecoLinha, mostrar, preenchido, pendente, mapsUrl, telLink, registroTexto, nomeCompleto, dataBR, setCaminho } from './lib.mjs';
 import { pagina, icone, imagem, placeholder, trilha, faqHtml, ctaFinal, caixaAutor, blocoAntesDepois, antesDepois } from './layout.mjs';
-import { foto, fotoEquipe, capaServico, capaResultado, fotoClinica, fotosClinica, todosCasos, faltando } from './imagens.mjs';
+import { foto, fotoEquipe, capaServico, capaResultado, fotoClinica, fotosClinica, todosCasos, casosPara, galeriaPara, faltando } from './imagens.mjs';
 const P_faltando = (x) => faltando.add(x);
 
 const fotoPro = (chave) => fotoEquipe(chave) || (profissionais[chave].foto ? { src: profissionais[chave].foto, largura: 960, altura: 1200 } : null);
@@ -616,6 +616,31 @@ ${ctaFinal('Não sabe por onde começar?', 'Na consulta definimos juntos o que t
   };
 }
 
+// Fotos de resultado que não formam um par antes/depois (rolagem horizontal)
+function blocoGaleria(s, temCasos) {
+  const fotos = galeriaPara(s.slug);
+  if (!fotos.length) return '';
+  const id = 'galeria-' + s.slug;
+  const nome = (s.nomeTexto || s.nome).toLowerCase();
+  return `<section class="secao ${temCasos ? 'secao-creme' : 'secao-clara'}" aria-labelledby="titulo-${id}">
+  <div class="container cabecalho-secao">
+    <h2 id="titulo-${id}">${esc(s.galeriaTitulo || (temCasos ? 'Mais resultados' : 'Resultado'))}</h2>
+    ${s.galeriaTexto ? `<p class="lead">${esc(s.galeriaTexto)}</p>` : ''}
+  </div>
+  <div class="carrossel-envoltorio">
+    <div class="carrossel galeria-resultados" id="${id}" tabindex="0" aria-label="Fotos de resultados de ${esc(nome)}">
+      ${fotos.map((f, i) => `<figure class="galeria-item">${imagem({ foto: f, alt: `Resultado ${i + 1} de ${nome} na Clínica Girlane Ferreira, em Joinville` })}</figure>`).join('')}
+    </div>
+    ${fotos.length > 2 ? `<div class="container carrossel-setas">
+      <span class="carrossel-setas-botoes">
+        <button class="seta" type="button" data-carrossel="${id}" data-direcao="-1" aria-label="Fotos anteriores">${icone('esquerda')}</button>
+        <button class="seta" type="button" data-carrossel="${id}" data-direcao="1" aria-label="Próximas fotos">${icone('direita')}</button>
+      </span>
+    </div>` : ''}
+  </div>
+</section>`;
+}
+
 export function paginaServico(s) {
   const nomeFrase = s.nomeTexto || s.nome.toLowerCase();
   // perguntas: do arquivo perguntas-frequentes.txt, se houver; senão, as do código
@@ -641,6 +666,7 @@ export function paginaServico(s) {
   <div class="botoes" style="margin-top:24px">${ctaServico}</div>
 </div></section>
 ${blocoAntesDepois({ servicos: s.casosDe || [s.slug], titulo: 'Resultado', sobretitulo: '', fundo: 'secao-clara', pagina: s.slug, completar: false, max: s.casosMax || 2 })}
+${blocoGaleria(s, casosPara(s.casosDe || [s.slug], 1, false).length > 0)}
 <article class="secao">
   <div class="container-texto prosa">
 

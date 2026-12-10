@@ -52,3 +52,11 @@ export function casosPara(servicos = [], max = 2, completar = true) {
   if (completar) for (const c of casos) if (!lista.includes(c)) lista.push(c);
   return [...new Set(lista)].slice(0, max);
 }
+
+// Fotos de resultado que não são um par antes/depois (montagens, resultado final, etapas).
+// Arquivos: img/galeria/<slug-do-tratamento>-<n>.webp
+export const galeriaPara = (slug) => Object.keys(manifest)
+  .map((k) => [k, k.match(/^img\/galeria\/(.+)-(\d+)\.webp$/)])
+  .filter(([, m]) => m && m[1] === slug)
+  .sort((a, b) => Number(a[1][2]) - Number(b[1][2]))
+  .map(([k]) => foto(k));

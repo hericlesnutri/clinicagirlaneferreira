@@ -400,6 +400,9 @@ a.cartao:hover { text-decoration: none; transform: translateY(-2px); }
 .ad { margin: 0; }
 .ad-unico { max-width: 560px; }
 .ad-palco { position: relative; overflow: hidden; border-radius: var(--r-interno); background: var(--areia); --pos: 50%; touch-action: pan-y; }
+/* Com mais de um caso lado a lado, todas as fotos usam o mesmo formato quadrado,
+   para os cartões ficarem com a mesma altura mesmo quando as fotos têm tamanhos diferentes */
+.grade-2 .ad-palco, .grade-3 .ad-palco { aspect-ratio: 1 / 1 !important; }
 .ad-palco img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .ad-antes { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
 .ad-linha { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.12); pointer-events: none; }
@@ -972,3 +975,8 @@ a.tag-servico:hover { text-decoration: none; border-color: rgb(0 0 0 / 0.12); co
 /* Chamada "Você não precisa tentar outra dieta da moda" */
 .chamada-nutri h2 { max-width: 22ch; margin-inline: auto; }
 .chamada-nutri h2 em { color: var(--bronze-forte); font-style: italic; }
+
+/* ---------------- Galeria de resultados (fotos que não são par antes/depois) ---------------- */
+.galeria-resultados { grid-auto-columns: max-content; align-items: start; }
+.galeria-item { margin: 0; height: clamp(280px, 52vw, 420px); border-radius: var(--r-cartao); overflow: hidden; background: var(--areia); border: 1px solid var(--borda-suave); }
+.galeria-item img { height: 100%; width: auto; max-width: min(82vw, 640px); object-fit: cover; display: block; }

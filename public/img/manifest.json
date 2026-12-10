@@ -1,4 +1,444 @@
 {
+ "img/antes-depois/bigode-chines-1-antes.webp": [
+  1017,
+  496
+ ],
+ "img/antes-depois/bigode-chines-1-depois.webp": [
+  1017,
+  496
+ ],
+ "img/antes-depois/bigode-chines-2-antes.webp": [
+  487,
+  876
+ ],
+ "img/antes-depois/bigode-chines-2-depois.webp": [
+  487,
+  876
+ ],
+ "img/antes-depois/bigode-chines-3-antes.webp": [
+  437,
+  1061
+ ],
+ "img/antes-depois/bigode-chines-3-depois.webp": [
+  437,
+  1061
+ ],
+ "img/antes-depois/bigode-chines-4-antes.webp": [
+  487,
+  780
+ ],
+ "img/antes-depois/bigode-chines-4-depois.webp": [
+  487,
+  780
+ ],
+ "img/antes-depois/bigode-chines-5-antes.webp": [
+  500,
+  1004
+ ],
+ "img/antes-depois/bigode-chines-5-depois.webp": [
+  500,
+  1004
+ ],
+ "img/antes-depois/bigode-chines-6-antes.webp": [
+  434,
+  1062
+ ],
+ "img/antes-depois/bigode-chines-6-depois.webp": [
+  434,
+  1062
+ ],
+ "img/antes-depois/bigode-chines-7-antes.webp": [
+  443,
+  1045
+ ],
+ "img/antes-depois/bigode-chines-7-depois.webp": [
+  443,
+  1045
+ ],
+ "img/antes-depois/bigode-chines-8-antes.webp": [
+  476,
+  903
+ ],
+ "img/antes-depois/bigode-chines-8-depois.webp": [
+  476,
+  903
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-1-antes.webp": [
+  495,
+  998
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-1-depois.webp": [
+  495,
+  998
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-2-antes.webp": [
+  505,
+  943
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-2-depois.webp": [
+  505,
+  943
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-3-antes.webp": [
+  507,
+  903
+ ],
+ "img/antes-depois/bioestimuladores-de-colageno-3-depois.webp": [
+  507,
+  903
+ ],
+ "img/antes-depois/clareamento-de-axilas-1-antes.webp": [
+  556,
+  1147
+ ],
+ "img/antes-depois/clareamento-de-axilas-1-depois.webp": [
+  556,
+  1147
+ ],
+ "img/antes-depois/clareamento-de-costas-1-antes.webp": [
+  530,
+  942
+ ],
+ "img/antes-depois/clareamento-de-costas-1-depois.webp": [
+  530,
+  942
+ ],
+ "img/antes-depois/clareamento-de-costas-2-antes.webp": [
+  525,
+  949
+ ],
+ "img/antes-depois/clareamento-de-costas-2-depois.webp": [
+  525,
+  949
+ ],
+ "img/antes-depois/clareamento-de-costas-3-antes.webp": [
+  510,
+  658
+ ],
+ "img/antes-depois/clareamento-de-costas-3-depois.webp": [
+  510,
+  658
+ ],
+ "img/antes-depois/clareamento-de-costas-4-antes.webp": [
+  536,
+  965
+ ],
+ "img/antes-depois/clareamento-de-costas-4-depois.webp": [
+  536,
+  965
+ ],
+ "img/antes-depois/despigmentacao-de-sobrancelhas-1-antes.webp": [
+  1142,
+  379
+ ],
+ "img/antes-depois/despigmentacao-de-sobrancelhas-1-depois.webp": [
+  1142,
+  379
+ ],
+ "img/antes-depois/flacidez-corporal-1-antes.webp": [
+  1000,
+  481
+ ],
+ "img/antes-depois/flacidez-corporal-1-depois.webp": [
+  1000,
+  481
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-1-antes.webp": [
+  540,
+  988
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-1-depois.webp": [
+  540,
+  988
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-2-antes.webp": [
+  697,
+  530
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-2-depois.webp": [
+  697,
+  530
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-3-antes.webp": [
+  457,
+  978
+ ],
+ "img/antes-depois/harmonizacao-do-queixo-3-depois.webp": [
+  457,
+  978
+ ],
+ "img/antes-depois/laser-co2-1-antes.webp": [
+  783,
+  774
+ ],
+ "img/antes-depois/laser-co2-1-depois.webp": [
+  783,
+  774
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-1-antes.webp": [
+  994,
+  485
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-1-depois.webp": [
+  994,
+  485
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-2-antes.webp": [
+  464,
+  977
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-2-depois.webp": [
+  464,
+  977
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-3-antes.webp": [
+  497,
+  877
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-3-depois.webp": [
+  497,
+  877
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-4-antes.webp": [
+  458,
+  692
+ ],
+ "img/antes-depois/lipo-enzimatica-de-papada-4-depois.webp": [
+  458,
+  692
+ ],
+ "img/antes-depois/micropigmentacao-de-sobrancelhas-1-antes.webp": [
+  1236,
+  495
+ ],
+ "img/antes-depois/micropigmentacao-de-sobrancelhas-1-depois.webp": [
+  1236,
+  495
+ ],
+ "img/antes-depois/micropigmentacao-de-sobrancelhas-2-antes.webp": [
+  1077,
+  537
+ ],
+ "img/antes-depois/micropigmentacao-de-sobrancelhas-2-depois.webp": [
+  1077,
+  537
+ ],
+ "img/antes-depois/micropigmentacao-labial-1-antes.webp": [
+  1102,
+  540
+ ],
+ "img/antes-depois/micropigmentacao-labial-1-depois.webp": [
+  1102,
+  540
+ ],
+ "img/antes-depois/micropigmentacao-labial-2-antes.webp": [
+  574,
+  1153
+ ],
+ "img/antes-depois/micropigmentacao-labial-2-depois.webp": [
+  574,
+  1153
+ ],
+ "img/antes-depois/micropigmentacao-labial-3-antes.webp": [
+  574,
+  1153
+ ],
+ "img/antes-depois/micropigmentacao-labial-3-depois.webp": [
+  574,
+  1153
+ ],
+ "img/antes-depois/micropigmentacao-labial-4-antes.webp": [
+  1168,
+  582
+ ],
+ "img/antes-depois/micropigmentacao-labial-4-depois.webp": [
+  1168,
+  582
+ ],
+ "img/antes-depois/olheiras-1-antes.webp": [
+  720,
+  558
+ ],
+ "img/antes-depois/olheiras-1-depois.webp": [
+  720,
+  558
+ ],
+ "img/antes-depois/preenchimento-labial-1-antes.webp": [
+  1000,
+  1333
+ ],
+ "img/antes-depois/preenchimento-labial-1-depois.webp": [
+  1000,
+  1333
+ ],
+ "img/antes-depois/reestruturacao-facial-1-antes.webp": [
+  537,
+  1080
+ ],
+ "img/antes-depois/reestruturacao-facial-1-depois.webp": [
+  537,
+  1080
+ ],
+ "img/antes-depois/reestruturacao-facial-2-antes.webp": [
+  639,
+  1280
+ ],
+ "img/antes-depois/reestruturacao-facial-2-depois.webp": [
+  639,
+  1280
+ ],
+ "img/antes-depois/reestruturacao-facial-3-antes.webp": [
+  1320,
+  1076
+ ],
+ "img/antes-depois/reestruturacao-facial-3-depois.webp": [
+  1320,
+  1076
+ ],
+ "img/antes-depois/reestruturacao-facial-4-antes.webp": [
+  1320,
+  1144
+ ],
+ "img/antes-depois/reestruturacao-facial-4-depois.webp": [
+  1320,
+  1144
+ ],
+ "img/antes-depois/reestruturacao-facial-5-antes.webp": [
+  900,
+  766
+ ],
+ "img/antes-depois/reestruturacao-facial-5-depois.webp": [
+  900,
+  766
+ ],
+ "img/antes-depois/remocao-de-sinais-1-antes.webp": [
+  565,
+  1060
+ ],
+ "img/antes-depois/remocao-de-sinais-1-depois.webp": [
+  565,
+  1060
+ ],
+ "img/antes-depois/remocao-de-sinais-2-antes.webp": [
+  577,
+  1160
+ ],
+ "img/antes-depois/remocao-de-sinais-2-depois.webp": [
+  577,
+  1160
+ ],
+ "img/antes-depois/remocao-de-sinais-3-antes.webp": [
+  563,
+  270
+ ],
+ "img/antes-depois/remocao-de-sinais-3-depois.webp": [
+  563,
+  270
+ ],
+ "img/antes-depois/rinomodelacao-1-antes.webp": [
+  900,
+  1468
+ ],
+ "img/antes-depois/rinomodelacao-1-depois.webp": [
+  900,
+  1468
+ ],
+ "img/antes-depois/rinomodelacao-2-antes.webp": [
+  637,
+  1160
+ ],
+ "img/antes-depois/rinomodelacao-2-depois.webp": [
+  637,
+  1160
+ ],
+ "img/antes-depois/toxina-botulinica-1-antes.webp": [
+  508,
+  428
+ ],
+ "img/antes-depois/toxina-botulinica-1-depois.webp": [
+  508,
+  428
+ ],
+ "img/antes-depois/toxina-botulinica-2-antes.webp": [
+  508,
+  432
+ ],
+ "img/antes-depois/toxina-botulinica-2-depois.webp": [
+  508,
+  432
+ ],
+ "img/antes-depois/toxina-botulinica-3-antes.webp": [
+  508,
+  408
+ ],
+ "img/antes-depois/toxina-botulinica-3-depois.webp": [
+  508,
+  408
+ ],
+ "img/antes-depois/toxina-botulinica-4-antes.webp": [
+  919,
+  559
+ ],
+ "img/antes-depois/toxina-botulinica-4-depois.webp": [
+  919,
+  559
+ ],
+ "img/antes-depois/toxina-botulinica-5-antes.webp": [
+  1049,
+  527
+ ],
+ "img/antes-depois/toxina-botulinica-5-depois.webp": [
+  1049,
+  527
+ ],
+ "img/antes-depois/toxina-botulinica-6-antes.webp": [
+  483,
+  1084
+ ],
+ "img/antes-depois/toxina-botulinica-6-depois.webp": [
+  483,
+  1084
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-1-antes.webp": [
+  1000,
+  421
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-1-depois.webp": [
+  1000,
+  421
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-2-antes.webp": [
+  577,
+  939
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-2-depois.webp": [
+  577,
+  939
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-3-antes.webp": [
+  569,
+  737
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-3-depois.webp": [
+  569,
+  737
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-4-antes.webp": [
+  1162,
+  535
+ ],
+ "img/antes-depois/tratamento-de-vasinhos-4-depois.webp": [
+  1162,
+  535
+ ],
+ "img/antes-depois/xantelasma-1-antes.webp": [
+  828,
+  395
+ ],
+ "img/antes-depois/xantelasma-1-depois.webp": [
+  828,
+  395
+ ],
  "img/clinica/atendimento-recepcao.webp": [
   1800,
   1200
@@ -19,6 +459,14 @@
   2000,
   1125
  ],
+ "img/clinica/hero-girlane-mobile.webp": [
+  1000,
+  1000
+ ],
+ "img/clinica/hero-girlane.webp": [
+  2000,
+  1167
+ ],
  "img/clinica/recepcao.webp": [
   1800,
   1200
@@ -31,17 +479,177 @@
   1600,
   1067
  ],
+ "img/equipe/diva-perfil.webp": [
+  356,
+  356
+ ],
  "img/equipe/diva.webp": [
   800,
   1000
+ ],
+ "img/equipe/girlane-perfil.webp": [
+  400,
+  400
  ],
  "img/equipe/girlane.webp": [
   800,
   1000
  ],
+ "img/equipe/hericles-perfil.webp": [
+  400,
+  400
+ ],
  "img/equipe/hericles.webp": [
   800,
   1000
+ ],
+ "img/galeria/bigode-chines-1.webp": [
+  1009,
+  862
+ ],
+ "img/galeria/clareamento-de-axilas-1.webp": [
+  1151,
+  1143
+ ],
+ "img/galeria/despigmentacao-de-sobrancelhas-1.webp": [
+  692,
+  866
+ ],
+ "img/galeria/harmonizacao-do-queixo-1.webp": [
+  756,
+  1015
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-1.webp": [
+  927,
+  1236
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-10.webp": [
+  1236,
+  927
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-11.webp": [
+  1187,
+  1237
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-2.webp": [
+  989,
+  1237
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-3.webp": [
+  1133,
+  1237
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-4.webp": [
+  1198,
+  1236
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-5.webp": [
+  974,
+  1231
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-6.webp": [
+  866,
+  1236
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-7.webp": [
+  807,
+  1237
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-8.webp": [
+  907,
+  1237
+ ],
+ "img/galeria/micropigmentacao-de-sobrancelhas-9.webp": [
+  971,
+  1184
+ ],
+ "img/galeria/micropigmentacao-labial-1.webp": [
+  1098,
+  1168
+ ],
+ "img/galeria/micropigmentacao-labial-2.webp": [
+  1062,
+  1066
+ ],
+ "img/galeria/micropigmentacao-labial-3.webp": [
+  1168,
+  762
+ ],
+ "img/galeria/preenchimento-labial-1.webp": [
+  1205,
+  1193
+ ],
+ "img/galeria/preenchimento-labial-2.webp": [
+  1046,
+  1076
+ ],
+ "img/galeria/preenchimento-labial-3.webp": [
+  989,
+  1237
+ ],
+ "img/nutricao/aplicativo.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/caixa-de-ferramentas.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/casos/daniela.webp": [
+  720,
+  900
+ ],
+ "img/nutricao/casos/djonatan.webp": [
+  720,
+  900
+ ],
+ "img/nutricao/casos/gabriel.webp": [
+  720,
+  900
+ ],
+ "img/nutricao/casos/hericles.webp": [
+  900,
+  792
+ ],
+ "img/nutricao/casos/leonardo.webp": [
+  720,
+  900
+ ],
+ "img/nutricao/check-in-semanal.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/composicao-corporal.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/consulta.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/hero-nutri-mobile.webp": [
+  750,
+  1000
+ ],
+ "img/nutricao/hero-nutri.webp": [
+  2000,
+  1167
+ ],
+ "img/nutricao/plano-alimentar.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/pre-consulta.webp": [
+  900,
+  563
+ ],
+ "img/nutricao/quem-sou-eu.webp": [
+  1600,
+  933
+ ],
+ "img/nutricao/suporte.webp": [
+  900,
+  563
  ],
  "img/tratamentos/bioestimuladores-de-colageno.webp": [
   1600,
@@ -51,9 +659,17 @@
   1600,
   1200
  ],
+ "img/tratamentos/emagrecimento.webp": [
+  1600,
+  1000
+ ],
  "img/tratamentos/harmonizacao-facial.webp": [
   1600,
   1200
+ ],
+ "img/tratamentos/hipertrofia.webp": [
+  1600,
+  1000
  ],
  "img/tratamentos/massagem-modeladora.webp": [
   1600,
@@ -63,6 +679,14 @@
   1600,
   1200
  ],
+ "img/tratamentos/nutricao-comportamental.webp": [
+  1600,
+  1000
+ ],
+ "img/tratamentos/nutricao-esportiva.webp": [
+  1600,
+  933
+ ],
  "img/tratamentos/nutricao-estetica.webp": [
   1600,
   1200
@@ -70,6 +694,74 @@
  "img/tratamentos/preenchimento-com-acido-hialuronico.webp": [
   1600,
   1200
+ ],
+ "img/tratamentos/preenchimento-labial.webp": [
+  1600,
+  1200
+ ],
+ "img/tratamentos/reestruturacao-facial.webp": [
+  1600,
+  1200
+ ],
+ "img/tratamentos/resultado/emagrecimento.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/flacidez-corporal.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/harmonizacao-do-queixo.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/hipertrofia.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/micropigmentacao-labial.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/nutricao-comportamental.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/nutricao-esportiva.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/nutricao-estetica.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/olheiras.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/preenchimento-labial.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/reestruturacao-facial.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/rinomodelacao.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/toxina-botulinica.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/tratamento-de-vasinhos.webp": [
+  1200,
+  800
+ ],
+ "img/tratamentos/resultado/xantelasma.webp": [
+  1200,
+  800
  ],
  "img/tratamentos/skinbooster.webp": [
   1600,
@@ -82,269 +774,5 @@
  "img/tratamentos/tratamento-de-manchas.webp": [
   1600,
   1200
- ],
- "img/clinica/hero-girlane.webp": [
-  2000,
-  1167
- ],
- "img/clinica/hero-girlane-mobile.webp": [
-  1000,
-  1000
- ],
- "img/tratamentos/emagrecimento.webp": [
-  1600,
-  1000
- ],
- "img/tratamentos/hipertrofia.webp": [
-  1600,
-  1000
- ],
- "img/tratamentos/nutricao-esportiva.webp": [
-  1600,
-  933
- ],
- "img/tratamentos/nutricao-comportamental.webp": [
-  1600,
-  1000
- ],
- "img/nutricao/pre-consulta.webp": [
-  900,
-  563
- ],
- "img/nutricao/consulta.webp": [
-  900,
-  563
- ],
- "img/nutricao/composicao-corporal.webp": [
-  900,
-  563
- ],
- "img/nutricao/plano-alimentar.webp": [
-  900,
-  563
- ],
- "img/nutricao/check-in-semanal.webp": [
-  900,
-  563
- ],
- "img/nutricao/suporte.webp": [
-  900,
-  563
- ],
- "img/nutricao/aplicativo.webp": [
-  900,
-  563
- ],
- "img/nutricao/caixa-de-ferramentas.webp": [
-  900,
-  563
- ],
- "img/equipe/hericles-perfil.webp": [
-  400,
-  400
- ],
- "img/equipe/girlane-perfil.webp": [
-  400,
-  400
- ],
- "img/nutricao/casos/leonardo.webp": [
-  720,
-  900
- ],
- "img/nutricao/casos/daniela.webp": [
-  720,
-  900
- ],
- "img/nutricao/casos/gabriel.webp": [
-  720,
-  900
- ],
- "img/nutricao/casos/djonatan.webp": [
-  720,
-  900
- ],
- "img/nutricao/casos/hericles.webp": [
-  900,
-  792
- ],
- "img/tratamentos/preenchimento-labial.webp": [
-  1600,
-  1200
- ],
- "img/antes-depois/toxina-botulinica-1-antes.webp": [
-  508,
-  428
- ],
- "img/antes-depois/toxina-botulinica-1-depois.webp": [
-  508,
-  428
- ],
- "img/antes-depois/flacidez-corporal-1-antes.webp": [
-  1000,
-  481
- ],
- "img/antes-depois/flacidez-corporal-1-depois.webp": [
-  1000,
-  481
- ],
- "img/antes-depois/tratamento-de-vasinhos-1-antes.webp": [
-  1000,
-  421
- ],
- "img/antes-depois/tratamento-de-vasinhos-1-depois.webp": [
-  1000,
-  421
- ],
- "img/antes-depois/rinomodelacao-1-antes.webp": [
-  900,
-  1468
- ],
- "img/antes-depois/rinomodelacao-1-depois.webp": [
-  900,
-  1468
- ],
- "img/antes-depois/preenchimento-labial-1-antes.webp": [
-  1000,
-  1333
- ],
- "img/antes-depois/preenchimento-labial-1-depois.webp": [
-  1000,
-  1333
- ],
- "img/antes-depois/xantelasma-1-antes.webp": [
-  828,
-  395
- ],
- "img/antes-depois/xantelasma-1-depois.webp": [
-  828,
-  395
- ],
- "img/antes-depois/toxina-botulinica-2-antes.webp": [
-  508,
-  432
- ],
- "img/antes-depois/toxina-botulinica-2-depois.webp": [
-  508,
-  432
- ],
- "img/antes-depois/toxina-botulinica-3-antes.webp": [
-  508,
-  408
- ],
- "img/antes-depois/toxina-botulinica-3-depois.webp": [
-  508,
-  408
- ],
- "img/tratamentos/resultado/toxina-botulinica.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/preenchimento-labial.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/rinomodelacao.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/flacidez-corporal.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/tratamento-de-vasinhos.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/xantelasma.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/emagrecimento.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/hipertrofia.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/nutricao-esportiva.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/nutricao-estetica.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/nutricao-comportamental.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/micropigmentacao-labial.webp": [
-  1200,
-  800
- ],
- "img/antes-depois/reestruturacao-facial-1-antes.webp": [
-  537,
-  1080
- ],
- "img/antes-depois/reestruturacao-facial-1-depois.webp": [
-  537,
-  1080
- ],
- "img/antes-depois/reestruturacao-facial-2-antes.webp": [
-  639,
-  1280
- ],
- "img/antes-depois/reestruturacao-facial-2-depois.webp": [
-  639,
-  1280
- ],
- "img/antes-depois/olheiras-1-antes.webp": [
-  720,
-  558
- ],
- "img/antes-depois/olheiras-1-depois.webp": [
-  720,
-  558
- ],
- "img/antes-depois/rinomodelacao-2-antes.webp": [
-  637,
-  1160
- ],
- "img/antes-depois/rinomodelacao-2-depois.webp": [
-  637,
-  1160
- ],
- "img/tratamentos/resultado/reestruturacao-facial.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/resultado/olheiras.webp": [
-  1200,
-  800
- ],
- "img/tratamentos/reestruturacao-facial.webp": [
-  1600,
-  1200
- ],
- "img/equipe/diva-perfil.webp": [
-  356,
-  356
- ],
- "img/nutricao/hero-nutri.webp": [
-  2000,
-  1167
- ],
- "img/nutricao/hero-nutri-mobile.webp": [
-  750,
-  1000
- ],
- "img/nutricao/quem-sou-eu.webp": [
-  1600,
-  933
- ],
- "img/tratamentos/resultado/harmonizacao-do-queixo.webp": [
-  1200,
-  800
  ]
 }

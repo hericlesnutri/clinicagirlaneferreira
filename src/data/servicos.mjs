@@ -25,6 +25,10 @@ export const queixas = [
   { titulo: 'Cicatrizes de acne e poros', texto: 'Textura irregular que a maquiagem não disfarça.', servico: 'microagulhamento' },
   { titulo: 'Inchaço e pernas pesadas', texto: 'Retenção de líquido que piora no fim do dia ou antes da menstruação.', servico: 'drenagem-linfatica' },
   { titulo: 'Celulite e contorno do corpo', texto: 'Furinhos e sensação de corpo pesado, mesmo cuidando da alimentação.', servico: 'celulite' },
+  { titulo: 'Papada', texto: 'Gordura embaixo do queixo que não sai com dieta e apaga a linha da mandíbula.', servico: 'lipo-enzimatica-de-papada' },
+  { titulo: 'Suor excessivo', texto: 'Axilas, mãos ou pés que suam muito além do normal, mesmo com antitranspirante.', servico: 'botox-para-suor-excessivo' },
+  { titulo: 'Axilas escuras', texto: 'Escurecimento causado por atrito, lâmina e irritação, que faz você evitar regata.', servico: 'clareamento-de-axilas' },
+  { titulo: 'Manchas nas costas', texto: 'Marcas de espinha e tom irregular que fazem você desistir do decote nas costas.', servico: 'clareamento-de-costas' },
   { titulo: 'Emagrecer sem ficar flácida', texto: 'Perder medidas mantendo músculo, firmeza e uma pele bonita.', servico: 'nutricao-estetica' },
 ];
 
@@ -125,13 +129,15 @@ const servicosBase = [
     curto: 'Suaviza as rugas de expressão da testa e ao redor dos olhos.',   // frase curta da página Serviços
     h1: 'Botox',
     subtitulo: 'Toxina botulínica',
-    casosMax: 3,   // mostra as três regiões do antes e depois
+    casosMax: 6,   // seis casos de antes e depois
     seoTitle: 'Botox em Joinville: toxina botulínica | Girlane Ferreira',
     metaDescription: 'Botox em Joinville para rugas da testa, entre as sobrancelhas e pés de galinha, com aplicação que preserva a expressão. Com a Dra. Girlane Ferreira.',
     resumo: 'A toxina botulínica, conhecida como botox, relaxa músculos da expressão e suaviza rugas dinâmicas da testa, da região entre as sobrancelhas e dos pés de galinha. O efeito começa entre 3 e 7 dias, fica completo em cerca de 15 dias e dura em média de 4 a 6 meses. Bem dosada, preserva a expressão.',
     procedimentoTipo: 'NoninvasiveProcedure',
     oQueE: [
-      'A toxina botulínica é um medicamento que bloqueia por um tempo a comunicação entre o nervo e o músculo. O músculo contrai menos, e a pele por cima para de dobrar sempre no mesmo lugar.',
+      'A ruga entre as sobrancelhas que faz você parecer brava sem estar. As linhas da testa que continuam lá com o rosto parado. Os pés de galinha que aparecem em toda foto sorrindo. Quase todas nascem do mesmo movimento, repetido milhares de vezes por dia.',
+      'A toxina botulínica é um medicamento que bloqueia por um tempo a comunicação entre o nervo e o músculo. O músculo contrai menos, a pele para de dobrar sempre no mesmo lugar e as linhas suavizam. Bem dosada, tira o ar de cansaço e mantém o seu jeito de sorrir e de olhar.',
+      'Cada rosto tem uma força muscular diferente. Por isso o atendimento é personalizado: planejamos a aplicação na consulta, olhando você em movimento, e não seguindo uma tabela de pontos.',
       '"Botox" é o nome de uma das marcas. Existem outras aprovadas pela Anvisa, e todas têm o mesmo princípio.',
     ],
     indicacoes: ['Rugas horizontais da testa', 'Linhas entre as sobrancelhas (glabela)', 'Pés de galinha', 'Prevenção de rugas em quem franze muito', 'Sorriso gengival e bruxismo (após consulta)'],
@@ -149,7 +155,7 @@ const servicosBase = [
       { q: 'Quem faz botox desde cedo envelhece melhor?', a: 'A toxina reduz a formação de rugas marcadas pelo movimento repetido, por isso é usada como prevenção. Ela não trata flacidez nem perda de volume, que pedem outros tratamentos.' },
       { q: 'Posso fazer botox e preenchimento no mesmo dia?', a: 'Muitas vezes sim, dependendo das áreas. Isso é decidido no plano de tratamento.' },
     ],
-    relacionados: ['harmonizacao-facial', 'bigode-chines', 'skinbooster'],
+    relacionados: ['botox-para-suor-excessivo', 'bigode-chines', 'harmonizacao-facial'],
     artigos: ['toxina-botulinica-ou-preenchimento'],
   },
   {
@@ -158,6 +164,7 @@ const servicosBase = [
     categoria: 'facial',
     pilar: 'pelequetoca',
     profissional: 'girlane',
+    casosMax: 3,
     nome: 'Estímulo de colágeno',   // antes "Bioestimuladores de colágeno"; o endereço da página continua o mesmo
     curto: 'Estimula o seu próprio colágeno para devolver firmeza.',   // frase curta da página Serviços
     h1: 'Estímulo de colágeno em Joinville',
@@ -538,6 +545,8 @@ const harmonizacao = servicosBase.find((x) => x.slug === 'harmonizacao-facial');
 const reestruturacao = {
   ...trocarNome(harmonizacao),
   slug: 'reestruturacao-facial',
+  casosDe: ['reestruturacao-facial'],
+  casosMax: 4,
   relacionados: ['harmonizacao-facial', 'bioestimuladores-de-colageno', 'toxina-botulinica'],
   artigos: harmonizacao.artigos,
 };
